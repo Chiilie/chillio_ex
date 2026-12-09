@@ -2,13 +2,6 @@
   "name": "Vietnam Movies",
   "plugins": [
     {
-      "id": "ophim",
-      "name": "OPhim",
-      "version": "1.0.6",
-      "iconUrl": "https://ophimcms.cc/favicon.png",
-      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/cine/vn/op.cine"
-    },
-    {
       "id": "hh3d",
       "name": "HH3D - Hoạt Hình 3D",
       "version": "1.2.1",

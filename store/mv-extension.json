@@ -182,6 +182,13 @@
         "version": "1.0.0",
         "iconUrl": "https://3dsieunet.com/favicon.svg",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/cine/vn/3dsn.cine"
+    },
+     {
+      "id": "zophim",
+    "name": "Zophim",
+    "version": "1.5",
+        "iconUrl": "",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/cine/vn/zp.cine"
     }
   ]
 }

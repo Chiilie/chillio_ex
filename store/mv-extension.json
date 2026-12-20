@@ -203,6 +203,13 @@
       "version": "1.0.0",
       "iconUrl": "https://rapchieuai.com/favicon.ico",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/cine/vn/rapai.cine"
+    },
+     {
+      "id": "phimly",
+        "name": "Phimly",
+        "version": "1.0.0",
+        "iconUrl": "https://phimly.com/favicon.svg",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/cine/vn/phly.cine"
     }
   ]
 }

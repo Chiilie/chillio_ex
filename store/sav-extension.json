@@ -140,6 +140,13 @@
       "version": "1.0.0",
       "iconUrl": "https://xxxtik.com/favicon.ico",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/short/xtik.cine"
+    },
+     {
+     "id": "pornai",
+      "name": "Porn.ai",
+      "version": "1.0.1",
+      "iconUrl": "https://porn.ai/icon-512.png",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/short/pai.cine"
     }
   ]
 }

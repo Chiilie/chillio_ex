@@ -14,6 +14,14 @@
       "version": "1.0.1",
       "iconUrl": "https://wmovies.org/favicon.ico",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/cn/chigawang.cine"
+    },
+    {
+      "id": "allaisex",
+      "name": "ALL AI SEX",
+      "version": "1.0.0",
+      "iconUrl": "https://allaisex.com/favicon.ico",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/cn/allais.cine"
     }
+    
   ]
 }

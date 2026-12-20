@@ -147,6 +147,13 @@
         "version": "1.0.0",
         "iconUrl": "https://phimsexai.xyz/wp-content/uploads/cropped-icon-192x192.jpg",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/vn/pxai.cine"
+    },
+     {
+     "id": "vlxxai",
+      "name": "VLXX AI",
+      "version": "1.0.0",
+      "iconUrl": "https://vlxxai.co/favicon.ico",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/vn/vlai.cine"
     }
   ]
 }

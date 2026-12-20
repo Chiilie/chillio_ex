@@ -17,10 +17,17 @@
     },
     {
       "id": "allaisex",
-      "name": "ALL AI SEX",
+      "name": "ALL AI SE",
       "version": "1.0.0",
       "iconUrl": "https://allaisex.com/favicon.ico",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/cn/allais.cine"
+    },
+    {
+      "id": "crdjai91",
+      "name": "91成人短剧",
+      "version": "1.0.1",
+      "iconUrl": "https://91crdjai.com/static/web/images/drama-logo.png",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/cn/cai91.cine"
     }
     
   ]

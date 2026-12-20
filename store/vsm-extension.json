@@ -49,6 +49,13 @@
       "version": "1.0.1",
       "iconUrl": "https://www.tvon.vn/favicon.ico",
       "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/short/vn/ton.cine"
+    },
+     {
+      "id": "huangguodrama",
+        "name": "Huangguo Drama",
+        "version": "1.0.0",
+        "iconUrl": "https://huangguodrama.ai/favicon.ico",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/short/vn/hggdra.cine"
     }
   ]
 }

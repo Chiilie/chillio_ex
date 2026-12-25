@@ -1,0 +1,12 @@
+{
+  "name": "Japanese Movie",
+  "plugins": [
+    {
+      "id": "evojav",
+      "name": "EVOJAV",
+      "version": "1.0.5",
+      "iconUrl": "https://evojav.pro/",
+      "scriptUrl": "https://github.com/Chiilie/chillio_cine/raw/refs/heads/main/repo/extension/adu/jp/evoj.cine"
+    }
+     ]
+}
